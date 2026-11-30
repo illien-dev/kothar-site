@@ -1,8 +1,8 @@
 {
   "name": "Kothar site",
-  "repo": "ilien-dev/kothar-site",
+  "repo": "illien-dev/kothar-site",
   "defaultBranch": "main",
-  "purpose": "presents Kothar at kothar.ilien.dev, in English and Spanish: what it does, how it works, what you get and how to install it.",
+  "purpose": "presents Kothar at kothar.illien.dev, in English and Spanish: what it does, how it works, what you get and how to install it.",
   "shipped": [],
   "issueFirst": true,
   "measured": {

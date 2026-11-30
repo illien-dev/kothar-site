@@ -5,8 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        One idea per issue. Kothar site presents Kothar at kothar.ilien.dev, in English and Spanish: what it does, how it works, what you get and how to install it. Ideas outside that purpose will be declined.
-        Search the [issues](https://github.com/ilien-dev/kothar-site/issues?q=is%3Aissue) and [pull requests](https://github.com/ilien-dev/kothar-site/pulls?q=is%3Apr) first.
+        One idea per issue. Kothar site presents Kothar at kothar.illien.dev, in English and Spanish: what it does, how it works, what you get and how to install it. Ideas outside that purpose will be declined.
+        Search the [issues](https://github.com/illien-dev/kothar-site/issues?q=is%3Aissue) and [pull requests](https://github.com/illien-dev/kothar-site/pulls?q=is%3Apr) first.
   - type: textarea
     id: problem
     attributes:

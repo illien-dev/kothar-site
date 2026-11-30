@@ -16,7 +16,7 @@ interface Props {
 }
 
 const { title, description, lang, locale, ogImageAlt, standalone = false } = Astro.props;
-const site = 'https://kothar.ilien.dev';
+const site = 'https://kothar.illien.dev';
 const canonical = new URL(Astro.url.pathname, site).href;
 const ld = {
   '@context': 'https://schema.org',
@@ -27,7 +27,7 @@ const ld = {
   description,
   url: `${site}${lang === 'es' ? '/es/' : '/'}`,
   license: 'https://opensource.org/licenses/MIT',
-  codeRepository: 'https://github.com/ilien-dev/kothar',
+  codeRepository: 'https://github.com/illien-dev/kothar',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
 };
 ---

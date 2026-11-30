@@ -1,9 +1,9 @@
 // Every word on the page, in English and Spanish. The copy follows the README of
-// ilien-dev/kothar (README.md and README.es.md): change it there first, then here.
+// illien-dev/kothar (README.md and README.es.md): change it there first, then here.
 
 export type Lang = 'en' | 'es';
 
-const repo = 'https://github.com/ilien-dev/kothar';
+const repo = 'https://github.com/illien-dev/kothar';
 
 export const dict = {
   en: {

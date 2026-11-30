@@ -1,6 +1,6 @@
 # kothar-site
 
-The product page for [Kothar](https://github.com/ilien-dev/kothar), live at **https://kothar.ilien.dev**,
+The product page for [Kothar](https://github.com/illien-dev/kothar), live at **https://kothar.illien.dev**,
 in English (`/`) and Spanish (`/es/`), with a light and a dark theme.
 
 Built with Astro, served as static assets by a Cloudflare Worker. Every push to `main` builds and

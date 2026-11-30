@@ -8,8 +8,8 @@ interface Props {
   t: Dict;
 }
 const { t } = Astro.props;
-const claudeLines = ['/plugin marketplace add ilien-dev/kothar', '/plugin install kothar@kothar'];
-const npxLine = ['npx skills add ilien-dev/kothar'];
+const claudeLines = ['/plugin marketplace add illien-dev/kothar', '/plugin install kothar@kothar'];
+const npxLine = ['npx skills add illien-dev/kothar'];
 const nav = [
   { id: 'how', n: '01', label: t.nav.how },
   { id: 'behind', n: '02', label: t.nav.behind },
@@ -18,7 +18,7 @@ const nav = [
   { id: 'install', n: '05', label: t.nav.install },
   { id: 'open', n: '06', label: t.nav.open },
 ];
-// The real passes of this logo, from .kothar/concepts/b-steps in ilien-dev/kothar.
+// The real passes of this logo, from .kothar/concepts/b-steps in illien-dev/kothar.
 const passes = [
   { v: 'v1', svg: '<rect x="28" y="28" width="94" height="94" rx="18"/><rect x="28" y="134" width="94" height="94" rx="18"/><rect x="134" y="134" width="94" height="94" rx="18"/><circle class="mark-disc" cx="181" cy="75" r="47"/>' },
   { v: 'v2', svg: '<rect x="20" y="164" width="72" height="72"/><rect x="92" y="92" width="72" height="72" rx="20"/><circle class="mark-disc" cx="200" cy="56" r="36"/>' },
@@ -74,7 +74,7 @@ const passes = [
         <div class="hero-install">
           <Cmd lines={claudeLines} label={t.hero.card} copy={t.copy}>
             <p class="cmd-foot">{t.hero.then} <code>/kothar:kothar</code></p>
-            <p class="cmd-foot cmd-foot-muted">{t.hero.others} <code>npx skills add ilien-dev/kothar</code></p>
+            <p class="cmd-foot cmd-foot-muted">{t.hero.others} <code>npx skills add illien-dev/kothar</code></p>
           </Cmd>
         </div>
       </div>
@@ -258,7 +258,7 @@ const passes = [
     </div>
     <div class="foot-line">
       <span>{t.open.tagline}</span>
-      <a href={repoUrl}>github.com/ilien-dev/kothar</a>
+      <a href={repoUrl}>github.com/illien-dev/kothar</a>
     </div>
   </footer>
 </main>
